@@ -1,0 +1,23 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pip_tmp/
+
+# Testing & caches
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+Bike-Rental-Forecasting.zip
+reports/SIP_Project_Report.md
+reports/Bike_Rental_SIP_Presentation.pptx
+reports/Viva_Questions_and_Answers.md

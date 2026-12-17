@@ -1,0 +1,106 @@
+{
+  "eda_figures": [
+    "reports\\figures\\eda_hourly_profile.png",
+    "reports\\figures\\eda_season_weather.png",
+    "reports\\figures\\eda_correlation_heatmap.png"
+  ],
+  "hourly": {
+    "granularity": "hourly",
+    "best_model_name": "Extra Trees Regressor",
+    "best_params": {
+      "n_estimators": 250,
+      "min_samples_leaf": 3,
+      "max_depth": 12
+    },
+    "metrics": {
+      "MAE": 50.1214,
+      "MSE": 5603.5311,
+      "RMSE": 74.8567,
+      "R2": 0.8849,
+      "RMSLE": 0.3895
+    },
+    "split_date": "2012-08-01",
+    "train_rows": 13747,
+    "test_rows": 3632,
+    "train_date_range": [
+      "2011-01-01",
+      "2012-07-31"
+    ],
+    "test_date_range": [
+      "2012-08-01",
+      "2012-12-31"
+    ],
+    "xgboost_included": true,
+    "models_evaluated": [
+      "Extra Trees Regressor",
+      "XGBoost Regressor",
+      "Gradient Boosting Regressor",
+      "Random Forest Regressor",
+      "Decision Tree Regressor",
+      "Linear Regression",
+      "Ridge Regression"
+    ],
+    "artifact_paths": {
+      "model": "models\\hourly\\best_model.joblib",
+      "comparison": "models\\hourly\\comparison.csv",
+      "feature_importance": "models\\hourly\\feature_importance.csv",
+      "test_predictions": "models\\hourly\\test_predictions.csv",
+      "figures": [
+        "reports\\figures\\hourly_model_comparison.png",
+        "reports\\figures\\hourly_actual_vs_predicted.png",
+        "reports\\figures\\hourly_residuals.png",
+        "reports\\figures\\hourly_feature_importance.png"
+      ]
+    }
+  },
+  "daily": {
+    "granularity": "daily",
+    "best_model_name": "Gradient Boosting Regressor",
+    "best_params": {
+      "subsample": 0.85,
+      "n_estimators": 250,
+      "max_depth": 3,
+      "learning_rate": 0.12
+    },
+    "metrics": {
+      "MAE": 850.2302,
+      "MSE": 981683.0413,
+      "RMSE": 990.7992,
+      "R2": 0.7139,
+      "RMSLE": 0.4506
+    },
+    "split_date": "2012-08-01",
+    "train_rows": 578,
+    "test_rows": 153,
+    "train_date_range": [
+      "2011-01-01",
+      "2012-07-31"
+    ],
+    "test_date_range": [
+      "2012-08-01",
+      "2012-12-31"
+    ],
+    "xgboost_included": true,
+    "models_evaluated": [
+      "Gradient Boosting Regressor",
+      "Linear Regression",
+      "Extra Trees Regressor",
+      "XGBoost Regressor",
+      "Ridge Regression",
+      "Random Forest Regressor",
+      "Decision Tree Regressor"
+    ],
+    "artifact_paths": {
+      "model": "models\\daily\\best_model.joblib",
+      "comparison": "models\\daily\\comparison.csv",
+      "feature_importance": "models\\daily\\feature_importance.csv",
+      "test_predictions": "models\\daily\\test_predictions.csv",
+      "figures": [
+        "reports\\figures\\daily_model_comparison.png",
+        "reports\\figures\\daily_actual_vs_predicted.png",
+        "reports\\figures\\daily_residuals.png",
+        "reports\\figures\\daily_feature_importance.png"
+      ]
+    }
+  }
+}

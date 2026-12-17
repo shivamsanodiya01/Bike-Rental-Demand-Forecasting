@@ -1,0 +1,49 @@
+{
+  "granularity": "hourly",
+  "best_model_name": "Extra Trees Regressor",
+  "best_params": {
+    "n_estimators": 250,
+    "min_samples_leaf": 3,
+    "max_depth": 12
+  },
+  "metrics": {
+    "MAE": 50.1214,
+    "MSE": 5603.5311,
+    "RMSE": 74.8567,
+    "R2": 0.8849,
+    "RMSLE": 0.3895
+  },
+  "split_date": "2012-08-01",
+  "train_rows": 13747,
+  "test_rows": 3632,
+  "train_date_range": [
+    "2011-01-01",
+    "2012-07-31"
+  ],
+  "test_date_range": [
+    "2012-08-01",
+    "2012-12-31"
+  ],
+  "xgboost_included": true,
+  "models_evaluated": [
+    "Extra Trees Regressor",
+    "XGBoost Regressor",
+    "Gradient Boosting Regressor",
+    "Random Forest Regressor",
+    "Decision Tree Regressor",
+    "Linear Regression",
+    "Ridge Regression"
+  ],
+  "artifact_paths": {
+    "model": "models\\hourly\\best_model.joblib",
+    "comparison": "models\\hourly\\comparison.csv",
+    "feature_importance": "models\\hourly\\feature_importance.csv",
+    "test_predictions": "models\\hourly\\test_predictions.csv",
+    "figures": [
+      "reports\\figures\\hourly_model_comparison.png",
+      "reports\\figures\\hourly_actual_vs_predicted.png",
+      "reports\\figures\\hourly_residuals.png",
+      "reports\\figures\\hourly_feature_importance.png"
+    ]
+  }
+}

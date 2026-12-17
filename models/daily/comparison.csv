@@ -1,0 +1,8 @@
+model_name,MAE,MSE,RMSE,R2,RMSLE,cv_RMSE,best_params
+Gradient Boosting Regressor,850.2302,981683.0413,990.7992,0.7139,0.4506,1276.5447,"{""subsample"": 0.85, ""n_estimators"": 250, ""max_depth"": 3, ""learning_rate"": 0.12}"
+Linear Regression,798.5638,1089696.2683,1043.8852,0.6824,0.4895,,{}
+Extra Trees Regressor,1003.3144,1360390.0645,1166.3576,0.6035,0.5,1370.548,"{""n_estimators"": 150, ""min_samples_leaf"": 1, ""max_depth"": 12}"
+XGBoost Regressor,979.121,1431219.6169,1196.3359,0.5829,0.4999,1426.4409,"{""subsample"": 0.85, ""n_estimators"": 200, ""max_depth"": 5, ""learning_rate"": 0.1, ""colsample_bytree"": 0.85}"
+Ridge Regression,977.2423,1441325.1089,1200.552,0.5799,0.5049,1398.5822,"{""alpha"": 15.0}"
+Random Forest Regressor,1155.6408,1804785.8163,1343.4232,0.474,0.5282,1372.6453,"{""n_estimators"": 250, ""min_samples_leaf"": 1, ""max_depth"": 12}"
+Decision Tree Regressor,1128.8355,2004116.852,1415.6683,0.4159,0.5556,1392.0044,"{""max_depth"": 14, ""min_samples_leaf"": 2}"
